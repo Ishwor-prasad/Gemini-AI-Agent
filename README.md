@@ -7,7 +7,8 @@ using Google Gemini as the language model with persistent memory.
 
 ## Workflow Overview
 
-**Project:** firstproject3  
+**Project:** GeminiWorkflow
+
 **Tag:** safalai  
 
 ## How It Works
